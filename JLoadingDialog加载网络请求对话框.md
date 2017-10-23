@@ -9,7 +9,7 @@ JLoadingDialog.with(this).dismiss();
 ```
  JLoadingDialog.with(this)
       .setCanceled(false) //设置手动不可取消
-      .setOrientation(XLoadingDialog.HORIZONTAL) //设置显示方式（水平或者垂直）
+      .setOrientation(JLoadingDialog.HORIZONTAL) //设置显示方式（水平或者垂直）
       .setBackgroundColor(Color.parseColor("#aa000000"))//设置对话框背景
       .setMessageColor(Color.WHITE)//设置消息字体颜色
       .setMessage("我正在加载中...")//设置消息文本
