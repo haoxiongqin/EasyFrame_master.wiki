@@ -1,5 +1,5 @@
 
-简化RecyclerView Adapter的开发库，包含添加Header，Footer，加载更多,加载失败，加载到底和支持多种布局，分割线工具类，加载动画`我们这里封装的adapter为了保证使用者的可定制性，并没有去改动去继承RecyclerView，而是通过改动adapter的方式来实现，
+简化RecyclerView Adapter的开发库，包含添加Header，Footer，加载更多,加载失败，加载到底和支持多种布局，分割线工具类，加载动画，`我们这里封装的adapter为了保证使用者的可定制性，并没有去改动去继承RecyclerView，而是通过改动adapter的方式来实现，
 使用者不需要为了本框架没有某个功能而纠结，你完全可以和其他自定义RecyclerView配合使用。`
 
 #### 方法使用
